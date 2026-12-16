@@ -1,33 +1,34 @@
 class GoplsMcpProxy < Formula
   desc "Refresh MCP stdio backends when workspace inputs change"
   homepage "https://github.com/fredgnr/gopls-mcp-proxy"
-  # Generated for 0.9.0 from the published release.
+  # Generated for 0.10.0 from the published release.
 
   on_macos do
     on_arm do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.9.0/gopls-mcp-proxy_v0.9.0_darwin_arm64.tar.gz"
-      sha256 "6999ef0e0f91e06678de82e8223656038a0c4fb4825ca1dcf77c8f179a895409"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_darwin_arm64.tar.gz"
+      sha256 "ff7819ed714d5158e1cdb1f962558268cc35a8d4388a4db414624d19911fb7f5"
     end
     on_intel do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.9.0/gopls-mcp-proxy_v0.9.0_darwin_amd64.tar.gz"
-      sha256 "d788795630829f8ca08297e7bedb6e91f62582b011e9952ed353d0b44af470ca"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_darwin_amd64.tar.gz"
+      sha256 "d31e948206c7f7870954ac7dd6b132b0845e71a3800842414e34b3536c76bc01"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.9.0/gopls-mcp-proxy_v0.9.0_linux_arm64.tar.gz"
-      sha256 "ef04179142e95eb21b5b0195c15f4f48ed55439c1766769a74eb969ad24882d0"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_linux_arm64.tar.gz"
+      sha256 "4fb50a0b86c009b6f05b6bcd523e5fdf8df41164f8d0d6972be4dfdee1490057"
     end
     on_intel do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.9.0/gopls-mcp-proxy_v0.9.0_linux_amd64.tar.gz"
-      sha256 "8f4fa751c1201845a33fedfaedb292089f0181ec4c2b8390db6cc45fb57b8402"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_linux_amd64.tar.gz"
+      sha256 "963ddfab33a31427484a58a9dcb4c2f5849d3d984d411b7f6a4150bdf60e9e39"
     end
   end
 
   def install
     bin.install "gopls-mcp-proxy"
     doc.install "README.md", "BUILDINFO"
+    doc.install "LICENSE.fsnotify" if File.exist?("LICENSE.fsnotify")
   end
 
   def caveats
