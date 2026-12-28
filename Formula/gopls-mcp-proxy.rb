@@ -1,27 +1,27 @@
 class GoplsMcpProxy < Formula
   desc "Refresh MCP stdio backends when workspace inputs change"
   homepage "https://github.com/fredgnr/gopls-mcp-proxy"
-  # Generated for 0.10.0 from the published release.
+  # Generated for 0.11.0 from the published release.
 
   on_macos do
     on_arm do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_darwin_arm64.tar.gz"
-      sha256 "ff7819ed714d5158e1cdb1f962558268cc35a8d4388a4db414624d19911fb7f5"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.11.0/gopls-mcp-proxy_v0.11.0_darwin_arm64.tar.gz"
+      sha256 "bc8be9006df42d12c97f067b0dccd19a134ef53400fad58c00abf466e41e173d"
     end
     on_intel do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_darwin_amd64.tar.gz"
-      sha256 "d31e948206c7f7870954ac7dd6b132b0845e71a3800842414e34b3536c76bc01"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.11.0/gopls-mcp-proxy_v0.11.0_darwin_amd64.tar.gz"
+      sha256 "bca889d4d5425671c354c64ef30dae91f3c81d4291b720fe6153511b57851a26"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_linux_arm64.tar.gz"
-      sha256 "4fb50a0b86c009b6f05b6bcd523e5fdf8df41164f8d0d6972be4dfdee1490057"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.11.0/gopls-mcp-proxy_v0.11.0_linux_arm64.tar.gz"
+      sha256 "a35793fa6e62b639cfca3a6b85c2da765f10b39d6687225b649420acbd0c357a"
     end
     on_intel do
-      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.10.0/gopls-mcp-proxy_v0.10.0_linux_amd64.tar.gz"
-      sha256 "963ddfab33a31427484a58a9dcb4c2f5849d3d984d411b7f6a4150bdf60e9e39"
+      url "https://github.com/fredgnr/gopls-mcp-proxy/releases/download/v0.11.0/gopls-mcp-proxy_v0.11.0_linux_amd64.tar.gz"
+      sha256 "811d08769048afb2cc3a6fc17c54c3c62a424efd2d405d15065f34a06012d5b7"
     end
   end
 
